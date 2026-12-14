@@ -1826,7 +1826,7 @@ ul {
 }
 
 .site-footer__bottom p:last-child {
-  color: rgba(var(--brown-rgb), 0.52);
+  color: rgba(var(--brown-rgb), 0.72);
   font-size: 0.78rem;
 }
 
